@@ -1,0 +1,7 @@
+{"username": "testuser1", "password": "password123"},
+{"username": "admin", "password": "adminpass"},
+{"username": "johndoe", "password": "securepwd"},
+{"username": "guest", "password": "guest"},
+{"username": "user001", "password": "p@ssword#"},
+{"username": "default", "password": "12345678"}
+

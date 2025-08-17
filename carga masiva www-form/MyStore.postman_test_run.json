@@ -1,0 +1,165 @@
+{
+	"id": "f2913df3-9a72-4e4a-b615-2033c928a8ea",
+	"name": "MyStore",
+	"timestamp": "2025-07-17T01:54:34.645Z",
+	"collection_id": "15054030-5e2d04dd-a932-495d-8e37-d73de2616e72",
+	"folder_id": 0,
+	"environment_id": "15054030-bbe6eaf0-4f76-4cb8-b444-353c3997e203",
+	"totalPass": 29,
+	"delay": 0,
+	"persist": true,
+	"status": "finished",
+	"startedAt": "2025-07-17T01:54:02.690Z",
+	"totalFail": 0,
+	"results": [
+		{
+			"id": "7eeac1a1-ee30-4527-b9e7-60e7790f8b93",
+			"name": "login",
+			"url": "https://0a7a0042045c39dc803ba84d00ab0033.web-security-academy.net/login",
+			"time": 1096,
+			"responseCode": {
+				"code": 200,
+				"name": "OK"
+			},
+			"tests": {
+				"Status code is 200": true
+			},
+			"testPassFailCounts": {
+				"Status code is 200": {
+					"pass": 29,
+					"fail": 0
+				}
+			},
+			"times": [
+				1102,
+				948,
+				797,
+				950,
+				1086,
+				1068,
+				867,
+				825,
+				1048,
+				1087,
+				1112,
+				1203,
+				823,
+				974,
+				871,
+				858,
+				875,
+				1063,
+				980,
+				937,
+				1093,
+				1281,
+				985,
+				852,
+				948,
+				1077,
+				864,
+				964,
+				1096
+			],
+			"allTests": [
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				},
+				{
+					"Status code is 200": true
+				}
+			]
+		}
+	],
+	"count": 29,
+	"totalTime": 28634,
+	"collection": {
+		"requests": [
+			{
+				"id": "7eeac1a1-ee30-4527-b9e7-60e7790f8b93",
+				"method": "POST"
+			}
+		]
+	}
+}
